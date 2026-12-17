@@ -1,0 +1,3 @@
+# Security Camera
+I'm too poor to buy a proper security camera...
+But I know how to program and have WAY too many ESP32 modules lying around
